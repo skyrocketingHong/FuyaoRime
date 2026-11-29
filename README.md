@@ -10,12 +10,16 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-blue" alt="GPL-3.0"></a>
 </p>
 
-Fuyao Rime 供鼠须管、小狼毫、Linux Rime、小企鹅输入法及元书使用。
+Fuyao Rime 基于 [雾凇拼音](https://github.com/iDvel/rime-ice) 的配置和词库，供鼠须管、小狼毫、Linux Rime、小企鹅输入法及元书使用。
 
 - 保留全拼、七种双拼、九键、部件拆字和英文方案。
-- 全拼加入万象语言模型、扩展词库、模糊音，以及带调注音的拆字混输。
+- 全拼集成 [万象语言模型](https://github.com/amzxyz/rime-wanxiang-data)、扩展词库和模糊音，并使用 [部件拆字](https://github.com/mirtlecn/rime-radical-pinyin) 的词库和带调注音资源支持拆字混输。
 - macOS、Windows 和 Linux fcitx5-rime 提供薄荷绿、柑橘黄皮肤，含明暗变体。
 - 提供四平台更新脚本和元书快捷指令。
+
+维基系词库的构建参考 [fcitx5-pinyin-zhwiki](https://github.com/felixonmars/fcitx5-pinyin-zhwiki) 的转换流程。完整清单见[来源与许可](#来源与许可)。
+
+配置包遵循 [GPL-3.0](LICENSE)。本项目主要供作者个人使用，不接受功能建议与定制请求，仅接受可复现的同步失败或配置错误报告。
 
 ## 安装
 
@@ -255,15 +259,13 @@ python3 -m unittest discover -s tests -p 'test_radical_readings.py' -v
 
 ## 来源与许可
 
-- 基础配置和词库由 Dvel 及其贡献者维护。[来源](https://github.com/iDvel/rime-ice)
+- [雾凇拼音](https://github.com/iDvel/rime-ice)：提供基础配置和词库，由 Dvel 及其贡献者维护。
 - [部件拆字](https://github.com/mirtlecn/rime-radical-pinyin)：拆字词库与带调注音。
-- [万象拼音](https://github.com/amzxyz/rime_wanxiang)、[万象语言模型](https://github.com/amzxyz/RIME-LMDG)。
+- [万象拼音](https://github.com/amzxyz/rime_wanxiang)、[万象语言模型](https://github.com/amzxyz/rime-wanxiang-data)。
 - [fcitx5-pinyin-zhwiki](https://github.com/felixonmars/fcitx5-pinyin-zhwiki)、[Wikimedia Dumps](https://dumps.wikimedia.org/)：维基系词库。
 - [萌娘百科词库](https://github.com/outloudvi/mw2fcitx)。
 - [搜狗词库](https://pinyin.sogou.com)、[深蓝词库转换](https://github.com/studyzy/imewlconverter)。
 - [中文姓名语料](https://github.com/wainshine/Chinese-Names-Corpus)、[pypinyin](https://github.com/mozillazg/pypinyin)。
-
-配置包遵循 [GPL-3.0](LICENSE)。本项目主要供作者个人使用，不接受功能建议与定制请求，仅接受可复现的同步失败或配置错误报告。
 
 ## AI 辅助开发
 
