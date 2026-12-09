@@ -1,0 +1,2756 @@
+"accentButtonBackgroundStyle":
+  "buttonStyleType": "geometry"
+  "cornerRadius": 7
+  "highlightColor": "#FFFFFF29"
+  "highlightLowerEdgeColor": "#00000000"
+  "insets":
+    "bottom": 3
+    "left": 3
+    "right": 3
+    "top": 3
+  "normalColor": "#B5D65A"
+  "normalLowerEdgeColor": "#00000000"
+"alphabeticButtonBackgroundStyle":
+  "buttonStyleType": "geometry"
+  "cornerRadius": 7
+  "highlightColor": "#FFFFFF70"
+  "highlightLowerEdgeColor": "#00000000"
+  "insets":
+    "bottom": 3
+    "left": 3
+    "right": 3
+    "top": 3
+  "normalColor": "#FFFFFF29"
+  "normalLowerEdgeColor": "#00000000"
+"alphabeticHintBackgroundStyle":
+  "borderSize": 0.5
+  "buttonStyleType": "geometry"
+  "cornerRadius": 10
+  "normalBorderColor": "#00000000"
+  "normalColor": "#FFFFFF33"
+"backspaceButton":
+  "action": "backspace"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "backspaceButtonForegroundStyle"
+  "repeatAction": "backspace"
+"backspaceButtonForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "highlightSystemImageName": "delete.left.fill"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "delete.left"
+"buttonStyleType": "text"
+"candidateContextMenu": []
+"col23CombinedStyle":
+  "size":
+    "width":
+      "percentage": 0.44
+"commitCandidateForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 17
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "选定"
+"eightButton":
+  "action":
+    "character": "8"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "eightButtonForegroundStyle"
+  - "eightButtonUpBadgeBadgeForegroundStyle"
+  - "eightButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "eightButtonHoldGrid"
+  "swipeDownAction":
+    "character": "８"
+  "swipeUpAction":
+    "character": "捌"
+"eightButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "８"
+"eightButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "８"
+"eightButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "8"
+"eightButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "eightButtonHoldSym0"
+    - "eightButtonHoldSym1"
+    - "eightButtonHoldSym2"
+    - "eightButtonHoldSym3"
+    - "eightButtonHoldSym4"
+    - "eightButtonHoldSym5"
+  - - "eightButtonHoldSym6"
+    - "eightButtonHoldSym7"
+    - "eightButtonHoldSym8"
+    - "eightButtonHoldSym9"
+    - "eightButtonHoldSym10"
+    - "eightButtonHoldSym11"
+  - - "eightButtonHoldSym12"
+    - "eightButtonHoldSym13"
+    - "eightButtonHoldSym14"
+"eightButtonHoldSym0":
+  "action":
+    "symbol": "八"
+  "foregroundStyle": "eightButtonHoldSym0FG"
+"eightButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "八"
+"eightButtonHoldSym1":
+  "action":
+    "symbol": "捌"
+  "foregroundStyle": "eightButtonHoldSym1FG"
+"eightButtonHoldSym10":
+  "action":
+    "symbol": "➑"
+  "foregroundStyle": "eightButtonHoldSym10FG"
+"eightButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➑"
+"eightButtonHoldSym11":
+  "action":
+    "symbol": "Ⅷ"
+  "foregroundStyle": "eightButtonHoldSym11FG"
+"eightButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅷ"
+"eightButtonHoldSym12":
+  "action":
+    "symbol": "ⅷ"
+  "foregroundStyle": "eightButtonHoldSym12FG"
+"eightButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅷ"
+"eightButtonHoldSym13":
+  "action":
+    "symbol": "㊇"
+  "foregroundStyle": "eightButtonHoldSym13FG"
+"eightButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊇"
+"eightButtonHoldSym14":
+  "action":
+    "symbol": "㈧"
+  "foregroundStyle": "eightButtonHoldSym14FG"
+"eightButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈧"
+"eightButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "捌"
+"eightButtonHoldSym2":
+  "action":
+    "symbol": "８"
+  "foregroundStyle": "eightButtonHoldSym2FG"
+"eightButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "８"
+"eightButtonHoldSym3":
+  "action":
+    "symbol": "⁸"
+  "foregroundStyle": "eightButtonHoldSym3FG"
+"eightButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁸"
+"eightButtonHoldSym4":
+  "action":
+    "symbol": "₈"
+  "foregroundStyle": "eightButtonHoldSym4FG"
+"eightButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₈"
+"eightButtonHoldSym5":
+  "action":
+    "symbol": "⑧"
+  "foregroundStyle": "eightButtonHoldSym5FG"
+"eightButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑧"
+"eightButtonHoldSym6":
+  "action":
+    "symbol": "➇"
+  "foregroundStyle": "eightButtonHoldSym6FG"
+"eightButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➇"
+"eightButtonHoldSym7":
+  "action":
+    "symbol": "⑻"
+  "foregroundStyle": "eightButtonHoldSym7FG"
+"eightButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑻"
+"eightButtonHoldSym8":
+  "action":
+    "symbol": "⒏"
+  "foregroundStyle": "eightButtonHoldSym8FG"
+"eightButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒏"
+"eightButtonHoldSym9":
+  "action":
+    "symbol": "❽"
+  "foregroundStyle": "eightButtonHoldSym9FG"
+"eightButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❽"
+"eightButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "捌"
+"eightButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "捌"
+"enterButton":
+  "action": "enter"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "enterButtonForegroundStyle"
+  "swipeUpAction":
+    "shortcut": "#Enter"
+  preediting:
+    backgroundStyle: "accentButtonBackgroundStyle"
+    foregroundStyle: "enterButtonReturnIconForegroundStyle"
+  states:
+  - when:
+      returnKeyType:
+      - 1
+      - 3
+      - 5
+      - 7
+      - 10
+      - 11
+    backgroundStyle: "accentButtonBackgroundStyle"
+    foregroundStyle: "enterButtonArrowUpForegroundStyle"
+  - when:
+      returnKeyType:
+      - 2
+      - 6
+      - 8
+    backgroundStyle: "accentButtonBackgroundStyle"
+    foregroundStyle: "enterButtonMagnifyingGlassForegroundStyle"
+  - when:
+      returnKeyType:
+      - 9
+    backgroundStyle: "accentButtonBackgroundStyle"
+    foregroundStyle: "enterButtonCheckmarkForegroundStyle"
+"enterButtonArrowUpForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFF"
+  "normalColor": "#FFFFFFFF"
+  "systemImageName": "arrow.up"
+"enterButtonCheckmarkForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFF"
+  "normalColor": "#FFFFFFFF"
+  "systemImageName": "checkmark"
+"enterButtonForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "return"
+"enterButtonMagnifyingGlassForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFF"
+  "normalColor": "#FFFFFFFF"
+  "systemImageName": "magnifyingglass"
+"enterButtonReturnIconForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFF"
+  "normalColor": "#FFFFFFFF"
+  "systemImageName": "return"
+"equalButton":
+  "action":
+    "character": "="
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "equalButtonForegroundStyle"
+  "swipeUpAction":
+    "character": "+"
+"equalButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 17
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "="
+"expandButton":
+  "action":
+    "shortcut": "#candidatesBarStateToggle"
+  "foregroundStyle": "expandButtonForegroundStyle"
+  "size":
+    "width": 46
+"expandButtonForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "chevron.down"
+"fiveButton":
+  "action":
+    "character": "5"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "fiveButtonForegroundStyle"
+  - "fiveButtonUpBadgeBadgeForegroundStyle"
+  - "fiveButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "fiveButtonHoldGrid"
+  "swipeDownAction":
+    "character": "５"
+  "swipeUpAction":
+    "character": "伍"
+"fiveButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "５"
+"fiveButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "５"
+"fiveButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "5"
+"fiveButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "fiveButtonHoldSym0"
+    - "fiveButtonHoldSym1"
+    - "fiveButtonHoldSym2"
+    - "fiveButtonHoldSym3"
+    - "fiveButtonHoldSym4"
+    - "fiveButtonHoldSym5"
+  - - "fiveButtonHoldSym6"
+    - "fiveButtonHoldSym7"
+    - "fiveButtonHoldSym8"
+    - "fiveButtonHoldSym9"
+    - "fiveButtonHoldSym10"
+    - "fiveButtonHoldSym11"
+  - - "fiveButtonHoldSym12"
+    - "fiveButtonHoldSym13"
+    - "fiveButtonHoldSym14"
+"fiveButtonHoldSym0":
+  "action":
+    "symbol": "五"
+  "foregroundStyle": "fiveButtonHoldSym0FG"
+"fiveButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "五"
+"fiveButtonHoldSym1":
+  "action":
+    "symbol": "伍"
+  "foregroundStyle": "fiveButtonHoldSym1FG"
+"fiveButtonHoldSym10":
+  "action":
+    "symbol": "➎"
+  "foregroundStyle": "fiveButtonHoldSym10FG"
+"fiveButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➎"
+"fiveButtonHoldSym11":
+  "action":
+    "symbol": "Ⅴ"
+  "foregroundStyle": "fiveButtonHoldSym11FG"
+"fiveButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅴ"
+"fiveButtonHoldSym12":
+  "action":
+    "symbol": "ⅴ"
+  "foregroundStyle": "fiveButtonHoldSym12FG"
+"fiveButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅴ"
+"fiveButtonHoldSym13":
+  "action":
+    "symbol": "㊄"
+  "foregroundStyle": "fiveButtonHoldSym13FG"
+"fiveButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊄"
+"fiveButtonHoldSym14":
+  "action":
+    "symbol": "㈤"
+  "foregroundStyle": "fiveButtonHoldSym14FG"
+"fiveButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈤"
+"fiveButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "伍"
+"fiveButtonHoldSym2":
+  "action":
+    "symbol": "５"
+  "foregroundStyle": "fiveButtonHoldSym2FG"
+"fiveButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "５"
+"fiveButtonHoldSym3":
+  "action":
+    "symbol": "⁵"
+  "foregroundStyle": "fiveButtonHoldSym3FG"
+"fiveButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁵"
+"fiveButtonHoldSym4":
+  "action":
+    "symbol": "₅"
+  "foregroundStyle": "fiveButtonHoldSym4FG"
+"fiveButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₅"
+"fiveButtonHoldSym5":
+  "action":
+    "symbol": "⑤"
+  "foregroundStyle": "fiveButtonHoldSym5FG"
+"fiveButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑤"
+"fiveButtonHoldSym6":
+  "action":
+    "symbol": "➄"
+  "foregroundStyle": "fiveButtonHoldSym6FG"
+"fiveButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➄"
+"fiveButtonHoldSym7":
+  "action":
+    "symbol": "⑸"
+  "foregroundStyle": "fiveButtonHoldSym7FG"
+"fiveButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑸"
+"fiveButtonHoldSym8":
+  "action":
+    "symbol": "⒌"
+  "foregroundStyle": "fiveButtonHoldSym8FG"
+"fiveButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒌"
+"fiveButtonHoldSym9":
+  "action":
+    "symbol": "❺"
+  "foregroundStyle": "fiveButtonHoldSym9FG"
+"fiveButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❺"
+"fiveButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "伍"
+"fiveButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "伍"
+"fontSize": 26
+"fontWeight": "semibold"
+"fourButton":
+  "action":
+    "character": "4"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "fourButtonForegroundStyle"
+  - "fourButtonUpBadgeBadgeForegroundStyle"
+  - "fourButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "fourButtonHoldGrid"
+  "swipeDownAction":
+    "character": "４"
+  "swipeUpAction":
+    "character": "肆"
+"fourButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "４"
+"fourButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "４"
+"fourButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "4"
+"fourButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "fourButtonHoldSym0"
+    - "fourButtonHoldSym1"
+    - "fourButtonHoldSym2"
+    - "fourButtonHoldSym3"
+    - "fourButtonHoldSym4"
+    - "fourButtonHoldSym5"
+  - - "fourButtonHoldSym6"
+    - "fourButtonHoldSym7"
+    - "fourButtonHoldSym8"
+    - "fourButtonHoldSym9"
+    - "fourButtonHoldSym10"
+    - "fourButtonHoldSym11"
+  - - "fourButtonHoldSym12"
+    - "fourButtonHoldSym13"
+    - "fourButtonHoldSym14"
+"fourButtonHoldSym0":
+  "action":
+    "symbol": "四"
+  "foregroundStyle": "fourButtonHoldSym0FG"
+"fourButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "四"
+"fourButtonHoldSym1":
+  "action":
+    "symbol": "肆"
+  "foregroundStyle": "fourButtonHoldSym1FG"
+"fourButtonHoldSym10":
+  "action":
+    "symbol": "➍"
+  "foregroundStyle": "fourButtonHoldSym10FG"
+"fourButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➍"
+"fourButtonHoldSym11":
+  "action":
+    "symbol": "Ⅳ"
+  "foregroundStyle": "fourButtonHoldSym11FG"
+"fourButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅳ"
+"fourButtonHoldSym12":
+  "action":
+    "symbol": "ⅳ"
+  "foregroundStyle": "fourButtonHoldSym12FG"
+"fourButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅳ"
+"fourButtonHoldSym13":
+  "action":
+    "symbol": "㊃"
+  "foregroundStyle": "fourButtonHoldSym13FG"
+"fourButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊃"
+"fourButtonHoldSym14":
+  "action":
+    "symbol": "㈣"
+  "foregroundStyle": "fourButtonHoldSym14FG"
+"fourButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈣"
+"fourButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "肆"
+"fourButtonHoldSym2":
+  "action":
+    "symbol": "４"
+  "foregroundStyle": "fourButtonHoldSym2FG"
+"fourButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "４"
+"fourButtonHoldSym3":
+  "action":
+    "symbol": "⁴"
+  "foregroundStyle": "fourButtonHoldSym3FG"
+"fourButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁴"
+"fourButtonHoldSym4":
+  "action":
+    "symbol": "₄"
+  "foregroundStyle": "fourButtonHoldSym4FG"
+"fourButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₄"
+"fourButtonHoldSym5":
+  "action":
+    "symbol": "④"
+  "foregroundStyle": "fourButtonHoldSym5FG"
+"fourButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "④"
+"fourButtonHoldSym6":
+  "action":
+    "symbol": "➃"
+  "foregroundStyle": "fourButtonHoldSym6FG"
+"fourButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➃"
+"fourButtonHoldSym7":
+  "action":
+    "symbol": "⑷"
+  "foregroundStyle": "fourButtonHoldSym7FG"
+"fourButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑷"
+"fourButtonHoldSym8":
+  "action":
+    "symbol": "⒋"
+  "foregroundStyle": "fourButtonHoldSym8FG"
+"fourButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒋"
+"fourButtonHoldSym9":
+  "action":
+    "symbol": "❹"
+  "foregroundStyle": "fourButtonHoldSym9FG"
+"fourButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❹"
+"fourButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "肆"
+"fourButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "肆"
+"holdGridBackgroundStyle":
+  "buttonStyleType": "geometry"
+  "cornerRadius": 10
+  "highlightColor": "#1C1C1E"
+  "normalColor": "#1C1C1E"
+"holdGridSelectedStyle":
+  "buttonStyleType": "geometry"
+  "cornerRadius": 8
+  "highlightColor": "#B5D65A"
+  "normalColor": "#B5D65A"
+"horizontalCandidateStyle":
+  "commentColor": "#FFFFFFF2"
+  "commentFontSize": 13
+  "commentFontWeight": "semibold"
+  "highlightBackgroundColor": "#00000000"
+  "indexColor": "#FFFFFFF2"
+  "indexFontSize": 12
+  "indexFontWeight": "semibold"
+  "preferredBackgroundColor": "#00000000"
+  "preferredCommentColor": "#FFFFFFF2"
+  "preferredIndexColor": "#FFFFFFF2"
+  "preferredTextColor": "#FFFFFFF2"
+  "textColor": "#FFFFFFF2"
+  "textFontSize": 17
+  "textFontWeight": "semibold"
+"horizontalCandidates":
+  "candidateStyle": "horizontalCandidateStyle"
+  "type": "horizontalCandidates"
+"horizontalCandidatesLayout":
+- "HStack":
+    "subviews":
+    - "Cell": "horizontalCandidates"
+    - "Cell": "expandButton"
+"horizontalCandidatesStyle":
+  "backgroundStyle": "keyboardBackgroundStyle"
+  "insets":
+    "bottom": 0
+    "left": 12
+    "top": 0
+"keyboardBackgroundStyle":
+  "buttonStyleType": "geometry"
+  "normalColor": "#00000003"
+"keyboardHeight": 311
+"keyboardLayout":
+- "VStack":
+    "style": "narrowVStackStyle"
+    "subviews":
+    - "Cell": "numericSymbolsCollection"
+    - "Cell": "returnLastKeyboardButton"
+- "VStack":
+    "style": "col23CombinedStyle"
+    "subviews":
+    - "HStack":
+        "style": "top75HStackStyle"
+        "subviews":
+        - "VStack":
+            "subviews":
+            - "Cell": "oneButton"
+            - "Cell": "fourButton"
+            - "Cell": "sevenButton"
+        - "VStack":
+            "subviews":
+            - "Cell": "twoButton"
+            - "Cell": "fiveButton"
+            - "Cell": "eightButton"
+    - "HStack":
+        "subviews":
+        - "Cell": "zeroButton"
+- "VStack":
+    "style": "wideVStackStyle"
+    "subviews":
+    - "Cell": "threeButton"
+    - "Cell": "sixButton"
+    - "Cell": "nineButton"
+    - "Cell": "spaceButton"
+- "VStack":
+    "style": "narrowVStackStyle"
+    "subviews":
+    - "Cell": "backspaceButton"
+    - "Cell": "periodButton"
+    - "Cell": "equalButton"
+    - "Cell": "enterButton"
+"keyboardStyle":
+  "backgroundStyle": "keyboardBackgroundStyle"
+"narrowVStackStyle":
+  "size":
+    "width":
+      "percentage": 0.17000000000000001
+"nineButton":
+  "action":
+    "character": "9"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "nineButtonForegroundStyle"
+  - "nineButtonUpBadgeBadgeForegroundStyle"
+  - "nineButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "nineButtonHoldGrid"
+  "swipeDownAction":
+    "character": "９"
+  "swipeUpAction":
+    "character": "玖"
+"nineButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "９"
+"nineButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "９"
+"nineButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "9"
+"nineButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "nineButtonHoldSym0"
+    - "nineButtonHoldSym1"
+    - "nineButtonHoldSym2"
+    - "nineButtonHoldSym3"
+    - "nineButtonHoldSym4"
+    - "nineButtonHoldSym5"
+  - - "nineButtonHoldSym6"
+    - "nineButtonHoldSym7"
+    - "nineButtonHoldSym8"
+    - "nineButtonHoldSym9"
+    - "nineButtonHoldSym10"
+    - "nineButtonHoldSym11"
+  - - "nineButtonHoldSym12"
+    - "nineButtonHoldSym13"
+    - "nineButtonHoldSym14"
+"nineButtonHoldSym0":
+  "action":
+    "symbol": "九"
+  "foregroundStyle": "nineButtonHoldSym0FG"
+"nineButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "九"
+"nineButtonHoldSym1":
+  "action":
+    "symbol": "玖"
+  "foregroundStyle": "nineButtonHoldSym1FG"
+"nineButtonHoldSym10":
+  "action":
+    "symbol": "➒"
+  "foregroundStyle": "nineButtonHoldSym10FG"
+"nineButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➒"
+"nineButtonHoldSym11":
+  "action":
+    "symbol": "Ⅸ"
+  "foregroundStyle": "nineButtonHoldSym11FG"
+"nineButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅸ"
+"nineButtonHoldSym12":
+  "action":
+    "symbol": "ⅸ"
+  "foregroundStyle": "nineButtonHoldSym12FG"
+"nineButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅸ"
+"nineButtonHoldSym13":
+  "action":
+    "symbol": "㊈"
+  "foregroundStyle": "nineButtonHoldSym13FG"
+"nineButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊈"
+"nineButtonHoldSym14":
+  "action":
+    "symbol": "㈨"
+  "foregroundStyle": "nineButtonHoldSym14FG"
+"nineButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈨"
+"nineButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "玖"
+"nineButtonHoldSym2":
+  "action":
+    "symbol": "９"
+  "foregroundStyle": "nineButtonHoldSym2FG"
+"nineButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "９"
+"nineButtonHoldSym3":
+  "action":
+    "symbol": "⁹"
+  "foregroundStyle": "nineButtonHoldSym3FG"
+"nineButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁹"
+"nineButtonHoldSym4":
+  "action":
+    "symbol": "₉"
+  "foregroundStyle": "nineButtonHoldSym4FG"
+"nineButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₉"
+"nineButtonHoldSym5":
+  "action":
+    "symbol": "⑨"
+  "foregroundStyle": "nineButtonHoldSym5FG"
+"nineButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑨"
+"nineButtonHoldSym6":
+  "action":
+    "symbol": "➈"
+  "foregroundStyle": "nineButtonHoldSym6FG"
+"nineButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➈"
+"nineButtonHoldSym7":
+  "action":
+    "symbol": "⑼"
+  "foregroundStyle": "nineButtonHoldSym7FG"
+"nineButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑼"
+"nineButtonHoldSym8":
+  "action":
+    "symbol": "⒐"
+  "foregroundStyle": "nineButtonHoldSym8FG"
+"nineButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒐"
+"nineButtonHoldSym9":
+  "action":
+    "symbol": "❾"
+  "foregroundStyle": "nineButtonHoldSym9FG"
+"nineButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❾"
+"nineButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "玖"
+"nineButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "玖"
+"normalColor": "#FFFFFFFA"
+"numericSymbolsCollection":
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "insets":
+    "bottom": 4
+    "left": 4
+    "right": 4
+    "top": 8
+  "type": "numericSymbols"
+"oneButton":
+  "action":
+    "character": "1"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "oneButtonForegroundStyle"
+  - "oneButtonUpBadgeBadgeForegroundStyle"
+  - "oneButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "oneButtonHoldGrid"
+  "swipeDownAction":
+    "character": "１"
+  "swipeUpAction":
+    "character": "壹"
+"oneButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "１"
+"oneButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "１"
+"oneButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "1"
+"oneButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "oneButtonHoldSym0"
+    - "oneButtonHoldSym1"
+    - "oneButtonHoldSym2"
+    - "oneButtonHoldSym3"
+    - "oneButtonHoldSym4"
+    - "oneButtonHoldSym5"
+  - - "oneButtonHoldSym6"
+    - "oneButtonHoldSym7"
+    - "oneButtonHoldSym8"
+    - "oneButtonHoldSym9"
+    - "oneButtonHoldSym10"
+    - "oneButtonHoldSym11"
+  - - "oneButtonHoldSym12"
+    - "oneButtonHoldSym13"
+    - "oneButtonHoldSym14"
+"oneButtonHoldSym0":
+  "action":
+    "symbol": "一"
+  "foregroundStyle": "oneButtonHoldSym0FG"
+"oneButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "一"
+"oneButtonHoldSym1":
+  "action":
+    "symbol": "壹"
+  "foregroundStyle": "oneButtonHoldSym1FG"
+"oneButtonHoldSym10":
+  "action":
+    "symbol": "➊"
+  "foregroundStyle": "oneButtonHoldSym10FG"
+"oneButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➊"
+"oneButtonHoldSym11":
+  "action":
+    "symbol": "Ⅰ"
+  "foregroundStyle": "oneButtonHoldSym11FG"
+"oneButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅰ"
+"oneButtonHoldSym12":
+  "action":
+    "symbol": "ⅰ"
+  "foregroundStyle": "oneButtonHoldSym12FG"
+"oneButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅰ"
+"oneButtonHoldSym13":
+  "action":
+    "symbol": "㊀"
+  "foregroundStyle": "oneButtonHoldSym13FG"
+"oneButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊀"
+"oneButtonHoldSym14":
+  "action":
+    "symbol": "㈠"
+  "foregroundStyle": "oneButtonHoldSym14FG"
+"oneButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈠"
+"oneButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "壹"
+"oneButtonHoldSym2":
+  "action":
+    "symbol": "１"
+  "foregroundStyle": "oneButtonHoldSym2FG"
+"oneButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "１"
+"oneButtonHoldSym3":
+  "action":
+    "symbol": "¹"
+  "foregroundStyle": "oneButtonHoldSym3FG"
+"oneButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "¹"
+"oneButtonHoldSym4":
+  "action":
+    "symbol": "₁"
+  "foregroundStyle": "oneButtonHoldSym4FG"
+"oneButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₁"
+"oneButtonHoldSym5":
+  "action":
+    "symbol": "①"
+  "foregroundStyle": "oneButtonHoldSym5FG"
+"oneButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "①"
+"oneButtonHoldSym6":
+  "action":
+    "symbol": "➀"
+  "foregroundStyle": "oneButtonHoldSym6FG"
+"oneButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➀"
+"oneButtonHoldSym7":
+  "action":
+    "symbol": "⑴"
+  "foregroundStyle": "oneButtonHoldSym7FG"
+"oneButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑴"
+"oneButtonHoldSym8":
+  "action":
+    "symbol": "⒈"
+  "foregroundStyle": "oneButtonHoldSym8FG"
+"oneButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒈"
+"oneButtonHoldSym9":
+  "action":
+    "symbol": "❶"
+  "foregroundStyle": "oneButtonHoldSym9FG"
+"oneButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❶"
+"oneButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "壹"
+"oneButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "壹"
+"periodButton":
+  "action":
+    "symbol": "."
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "periodButtonForegroundStyle"
+"periodButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 17
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "."
+"preeditForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 17
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+"preeditHeight": 27
+"preeditStyle":
+  "backgroundStyle": "keyboardBackgroundStyle"
+  "foregroundStyle": "preeditForegroundStyle"
+  "insets":
+    "left": 4
+    "top": 2
+"returnLastKeyboardButton":
+  "action": "returnLastKeyboard"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "returnLastKeyboardButtonForegroundStyle"
+  "size":
+    "height": "1/4"
+"returnLastKeyboardButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 17
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "返回"
+"sevenButton":
+  "action":
+    "character": "7"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "sevenButtonForegroundStyle"
+  - "sevenButtonUpBadgeBadgeForegroundStyle"
+  - "sevenButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "sevenButtonHoldGrid"
+  "swipeDownAction":
+    "character": "７"
+  "swipeUpAction":
+    "character": "柒"
+"sevenButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "７"
+"sevenButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "７"
+"sevenButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "7"
+"sevenButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "sevenButtonHoldSym0"
+    - "sevenButtonHoldSym1"
+    - "sevenButtonHoldSym2"
+    - "sevenButtonHoldSym3"
+    - "sevenButtonHoldSym4"
+    - "sevenButtonHoldSym5"
+  - - "sevenButtonHoldSym6"
+    - "sevenButtonHoldSym7"
+    - "sevenButtonHoldSym8"
+    - "sevenButtonHoldSym9"
+    - "sevenButtonHoldSym10"
+    - "sevenButtonHoldSym11"
+  - - "sevenButtonHoldSym12"
+    - "sevenButtonHoldSym13"
+    - "sevenButtonHoldSym14"
+"sevenButtonHoldSym0":
+  "action":
+    "symbol": "七"
+  "foregroundStyle": "sevenButtonHoldSym0FG"
+"sevenButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "七"
+"sevenButtonHoldSym1":
+  "action":
+    "symbol": "柒"
+  "foregroundStyle": "sevenButtonHoldSym1FG"
+"sevenButtonHoldSym10":
+  "action":
+    "symbol": "➐"
+  "foregroundStyle": "sevenButtonHoldSym10FG"
+"sevenButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➐"
+"sevenButtonHoldSym11":
+  "action":
+    "symbol": "Ⅶ"
+  "foregroundStyle": "sevenButtonHoldSym11FG"
+"sevenButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅶ"
+"sevenButtonHoldSym12":
+  "action":
+    "symbol": "ⅶ"
+  "foregroundStyle": "sevenButtonHoldSym12FG"
+"sevenButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅶ"
+"sevenButtonHoldSym13":
+  "action":
+    "symbol": "㊆"
+  "foregroundStyle": "sevenButtonHoldSym13FG"
+"sevenButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊆"
+"sevenButtonHoldSym14":
+  "action":
+    "symbol": "㈦"
+  "foregroundStyle": "sevenButtonHoldSym14FG"
+"sevenButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈦"
+"sevenButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "柒"
+"sevenButtonHoldSym2":
+  "action":
+    "symbol": "７"
+  "foregroundStyle": "sevenButtonHoldSym2FG"
+"sevenButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "７"
+"sevenButtonHoldSym3":
+  "action":
+    "symbol": "⁷"
+  "foregroundStyle": "sevenButtonHoldSym3FG"
+"sevenButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁷"
+"sevenButtonHoldSym4":
+  "action":
+    "symbol": "₇"
+  "foregroundStyle": "sevenButtonHoldSym4FG"
+"sevenButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₇"
+"sevenButtonHoldSym5":
+  "action":
+    "symbol": "⑦"
+  "foregroundStyle": "sevenButtonHoldSym5FG"
+"sevenButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑦"
+"sevenButtonHoldSym6":
+  "action":
+    "symbol": "➆"
+  "foregroundStyle": "sevenButtonHoldSym6FG"
+"sevenButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➆"
+"sevenButtonHoldSym7":
+  "action":
+    "symbol": "⑺"
+  "foregroundStyle": "sevenButtonHoldSym7FG"
+"sevenButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑺"
+"sevenButtonHoldSym8":
+  "action":
+    "symbol": "⒎"
+  "foregroundStyle": "sevenButtonHoldSym8FG"
+"sevenButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒎"
+"sevenButtonHoldSym9":
+  "action":
+    "symbol": "❼"
+  "foregroundStyle": "sevenButtonHoldSym9FG"
+"sevenButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❼"
+"sevenButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "柒"
+"sevenButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "柒"
+"sixButton":
+  "action":
+    "character": "6"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "sixButtonForegroundStyle"
+  - "sixButtonUpBadgeBadgeForegroundStyle"
+  - "sixButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "sixButtonHoldGrid"
+  "swipeDownAction":
+    "character": "６"
+  "swipeUpAction":
+    "character": "陆"
+"sixButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "６"
+"sixButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "６"
+"sixButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "6"
+"sixButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "sixButtonHoldSym0"
+    - "sixButtonHoldSym1"
+    - "sixButtonHoldSym2"
+    - "sixButtonHoldSym3"
+    - "sixButtonHoldSym4"
+    - "sixButtonHoldSym5"
+  - - "sixButtonHoldSym6"
+    - "sixButtonHoldSym7"
+    - "sixButtonHoldSym8"
+    - "sixButtonHoldSym9"
+    - "sixButtonHoldSym10"
+    - "sixButtonHoldSym11"
+  - - "sixButtonHoldSym12"
+    - "sixButtonHoldSym13"
+    - "sixButtonHoldSym14"
+"sixButtonHoldSym0":
+  "action":
+    "symbol": "六"
+  "foregroundStyle": "sixButtonHoldSym0FG"
+"sixButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "六"
+"sixButtonHoldSym1":
+  "action":
+    "symbol": "陆"
+  "foregroundStyle": "sixButtonHoldSym1FG"
+"sixButtonHoldSym10":
+  "action":
+    "symbol": "➏"
+  "foregroundStyle": "sixButtonHoldSym10FG"
+"sixButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➏"
+"sixButtonHoldSym11":
+  "action":
+    "symbol": "Ⅵ"
+  "foregroundStyle": "sixButtonHoldSym11FG"
+"sixButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅵ"
+"sixButtonHoldSym12":
+  "action":
+    "symbol": "ⅵ"
+  "foregroundStyle": "sixButtonHoldSym12FG"
+"sixButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅵ"
+"sixButtonHoldSym13":
+  "action":
+    "symbol": "㊅"
+  "foregroundStyle": "sixButtonHoldSym13FG"
+"sixButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊅"
+"sixButtonHoldSym14":
+  "action":
+    "symbol": "㈥"
+  "foregroundStyle": "sixButtonHoldSym14FG"
+"sixButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈥"
+"sixButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "陆"
+"sixButtonHoldSym2":
+  "action":
+    "symbol": "６"
+  "foregroundStyle": "sixButtonHoldSym2FG"
+"sixButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "６"
+"sixButtonHoldSym3":
+  "action":
+    "symbol": "⁶"
+  "foregroundStyle": "sixButtonHoldSym3FG"
+"sixButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁶"
+"sixButtonHoldSym4":
+  "action":
+    "symbol": "₆"
+  "foregroundStyle": "sixButtonHoldSym4FG"
+"sixButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₆"
+"sixButtonHoldSym5":
+  "action":
+    "symbol": "⑥"
+  "foregroundStyle": "sixButtonHoldSym5FG"
+"sixButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑥"
+"sixButtonHoldSym6":
+  "action":
+    "symbol": "➅"
+  "foregroundStyle": "sixButtonHoldSym6FG"
+"sixButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➅"
+"sixButtonHoldSym7":
+  "action":
+    "symbol": "⑹"
+  "foregroundStyle": "sixButtonHoldSym7FG"
+"sixButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑹"
+"sixButtonHoldSym8":
+  "action":
+    "symbol": "⒍"
+  "foregroundStyle": "sixButtonHoldSym8FG"
+"sixButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒍"
+"sixButtonHoldSym9":
+  "action":
+    "symbol": "❻"
+  "foregroundStyle": "sixButtonHoldSym9FG"
+"sixButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❻"
+"sixButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "陆"
+"sixButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "陆"
+"spaceButton":
+  "action": "space"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "spaceButtonForegroundStyle"
+  "swipeUpAction":
+    "shortcut": "#次选上屏"
+"spaceButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 17
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+"systemButtonBackgroundStyle":
+  "buttonStyleType": "geometry"
+  "cornerRadius": 7
+  "highlightColor": "#FFFFFF70"
+  "highlightLowerEdgeColor": "#00000000"
+  "insets":
+    "bottom": 3
+    "left": 3
+    "right": 3
+    "top": 3
+  "normalColor": "#FFFFFF29"
+  "normalLowerEdgeColor": "#00000000"
+"threeButton":
+  "action":
+    "character": "3"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "threeButtonForegroundStyle"
+  - "threeButtonUpBadgeBadgeForegroundStyle"
+  - "threeButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "threeButtonHoldGrid"
+  "swipeDownAction":
+    "character": "３"
+  "swipeUpAction":
+    "character": "叁"
+"threeButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "３"
+"threeButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "３"
+"threeButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "3"
+"threeButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "threeButtonHoldSym0"
+    - "threeButtonHoldSym1"
+    - "threeButtonHoldSym2"
+    - "threeButtonHoldSym3"
+    - "threeButtonHoldSym4"
+    - "threeButtonHoldSym5"
+  - - "threeButtonHoldSym6"
+    - "threeButtonHoldSym7"
+    - "threeButtonHoldSym8"
+    - "threeButtonHoldSym9"
+    - "threeButtonHoldSym10"
+    - "threeButtonHoldSym11"
+  - - "threeButtonHoldSym12"
+    - "threeButtonHoldSym13"
+    - "threeButtonHoldSym14"
+"threeButtonHoldSym0":
+  "action":
+    "symbol": "三"
+  "foregroundStyle": "threeButtonHoldSym0FG"
+"threeButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "三"
+"threeButtonHoldSym1":
+  "action":
+    "symbol": "叁"
+  "foregroundStyle": "threeButtonHoldSym1FG"
+"threeButtonHoldSym10":
+  "action":
+    "symbol": "➌"
+  "foregroundStyle": "threeButtonHoldSym10FG"
+"threeButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➌"
+"threeButtonHoldSym11":
+  "action":
+    "symbol": "Ⅲ"
+  "foregroundStyle": "threeButtonHoldSym11FG"
+"threeButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅲ"
+"threeButtonHoldSym12":
+  "action":
+    "symbol": "ⅲ"
+  "foregroundStyle": "threeButtonHoldSym12FG"
+"threeButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅲ"
+"threeButtonHoldSym13":
+  "action":
+    "symbol": "㊂"
+  "foregroundStyle": "threeButtonHoldSym13FG"
+"threeButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊂"
+"threeButtonHoldSym14":
+  "action":
+    "symbol": "㈢"
+  "foregroundStyle": "threeButtonHoldSym14FG"
+"threeButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈢"
+"threeButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "叁"
+"threeButtonHoldSym2":
+  "action":
+    "symbol": "３"
+  "foregroundStyle": "threeButtonHoldSym2FG"
+"threeButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "３"
+"threeButtonHoldSym3":
+  "action":
+    "symbol": "³"
+  "foregroundStyle": "threeButtonHoldSym3FG"
+"threeButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "³"
+"threeButtonHoldSym4":
+  "action":
+    "symbol": "₃"
+  "foregroundStyle": "threeButtonHoldSym4FG"
+"threeButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₃"
+"threeButtonHoldSym5":
+  "action":
+    "symbol": "③"
+  "foregroundStyle": "threeButtonHoldSym5FG"
+"threeButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "③"
+"threeButtonHoldSym6":
+  "action":
+    "symbol": "➂"
+  "foregroundStyle": "threeButtonHoldSym6FG"
+"threeButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➂"
+"threeButtonHoldSym7":
+  "action":
+    "symbol": "⑶"
+  "foregroundStyle": "threeButtonHoldSym7FG"
+"threeButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑶"
+"threeButtonHoldSym8":
+  "action":
+    "symbol": "⒊"
+  "foregroundStyle": "threeButtonHoldSym8FG"
+"threeButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒊"
+"threeButtonHoldSym9":
+  "action":
+    "symbol": "❸"
+  "foregroundStyle": "threeButtonHoldSym9FG"
+"threeButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❸"
+"threeButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "叁"
+"threeButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "叁"
+"toolbarHeight": 46
+"toolbarKeyboardDismissButton":
+  "action": "dismissKeyboard"
+  "foregroundStyle": "toolbarKeyboardDismissButtonForegroundStyle"
+  "size":
+    "width": "1/8"
+"toolbarKeyboardDismissButtonForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "chevron.down"
+"toolbarKeyboardMenuButton":
+  "action":
+    "shortcut": "#keyboardMenu"
+  "foregroundStyle": "toolbarKeyboardMenuButtonForegroundStyle"
+  "size":
+    "width": "1/8"
+"toolbarKeyboardMenuButtonForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "command"
+"toolbarLayout":
+- "HStack":
+    "subviews":
+    - "Cell": "toolbarKeyboardMenuButton"
+    - "Cell": "spacer"
+    - "Cell": "toolbarKeyboardDismissButton"
+"toolbarStyle":
+  "backgroundStyle": "keyboardBackgroundStyle"
+"top75HStackStyle":
+  "size":
+    "height": "3/4"
+"twoButton":
+  "action":
+    "character": "2"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "twoButtonForegroundStyle"
+  - "twoButtonUpBadgeBadgeForegroundStyle"
+  - "twoButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "twoButtonHoldGrid"
+  "swipeDownAction":
+    "character": "２"
+  "swipeUpAction":
+    "character": "贰"
+"twoButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "２"
+"twoButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "２"
+"twoButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "2"
+"twoButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "twoButtonHoldSym0"
+    - "twoButtonHoldSym1"
+    - "twoButtonHoldSym2"
+    - "twoButtonHoldSym3"
+    - "twoButtonHoldSym4"
+    - "twoButtonHoldSym5"
+  - - "twoButtonHoldSym6"
+    - "twoButtonHoldSym7"
+    - "twoButtonHoldSym8"
+    - "twoButtonHoldSym9"
+    - "twoButtonHoldSym10"
+    - "twoButtonHoldSym11"
+  - - "twoButtonHoldSym12"
+    - "twoButtonHoldSym13"
+    - "twoButtonHoldSym14"
+"twoButtonHoldSym0":
+  "action":
+    "symbol": "二"
+  "foregroundStyle": "twoButtonHoldSym0FG"
+"twoButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "二"
+"twoButtonHoldSym1":
+  "action":
+    "symbol": "贰"
+  "foregroundStyle": "twoButtonHoldSym1FG"
+"twoButtonHoldSym10":
+  "action":
+    "symbol": "➋"
+  "foregroundStyle": "twoButtonHoldSym10FG"
+"twoButtonHoldSym10FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➋"
+"twoButtonHoldSym11":
+  "action":
+    "symbol": "Ⅱ"
+  "foregroundStyle": "twoButtonHoldSym11FG"
+"twoButtonHoldSym11FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "Ⅱ"
+"twoButtonHoldSym12":
+  "action":
+    "symbol": "ⅱ"
+  "foregroundStyle": "twoButtonHoldSym12FG"
+"twoButtonHoldSym12FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "ⅱ"
+"twoButtonHoldSym13":
+  "action":
+    "symbol": "㊁"
+  "foregroundStyle": "twoButtonHoldSym13FG"
+"twoButtonHoldSym13FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㊁"
+"twoButtonHoldSym14":
+  "action":
+    "symbol": "㈡"
+  "foregroundStyle": "twoButtonHoldSym14FG"
+"twoButtonHoldSym14FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "㈡"
+"twoButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "贰"
+"twoButtonHoldSym2":
+  "action":
+    "symbol": "２"
+  "foregroundStyle": "twoButtonHoldSym2FG"
+"twoButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "２"
+"twoButtonHoldSym3":
+  "action":
+    "symbol": "²"
+  "foregroundStyle": "twoButtonHoldSym3FG"
+"twoButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "²"
+"twoButtonHoldSym4":
+  "action":
+    "symbol": "₂"
+  "foregroundStyle": "twoButtonHoldSym4FG"
+"twoButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₂"
+"twoButtonHoldSym5":
+  "action":
+    "symbol": "②"
+  "foregroundStyle": "twoButtonHoldSym5FG"
+"twoButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "②"
+"twoButtonHoldSym6":
+  "action":
+    "symbol": "➁"
+  "foregroundStyle": "twoButtonHoldSym6FG"
+"twoButtonHoldSym6FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "➁"
+"twoButtonHoldSym7":
+  "action":
+    "symbol": "⑵"
+  "foregroundStyle": "twoButtonHoldSym7FG"
+"twoButtonHoldSym7FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⑵"
+"twoButtonHoldSym8":
+  "action":
+    "symbol": "⒉"
+  "foregroundStyle": "twoButtonHoldSym8FG"
+"twoButtonHoldSym8FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⒉"
+"twoButtonHoldSym9":
+  "action":
+    "symbol": "❷"
+  "foregroundStyle": "twoButtonHoldSym9FG"
+"twoButtonHoldSym9FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "❷"
+"twoButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "贰"
+"twoButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "贰"
+"verticalBackspaceButtonStyle":
+  "action": "backspace"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "verticalBackspaceButtonStyleForegroundStyle"
+"verticalBackspaceButtonStyleForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "delete.left"
+"verticalCandidateStyle":
+  "commentColor": "#FFFFFFF2"
+  "commentFontSize": 13
+  "commentFontWeight": "semibold"
+  "highlightBackgroundColor": "#00000000"
+  "indexColor": "#FFFFFFF2"
+  "indexFontSize": 12
+  "indexFontWeight": "semibold"
+  "insets":
+    "bottom": 4
+    "left": 6
+    "right": 6
+    "top": 4
+  "preferredBackgroundColor": "#00000000"
+  "preferredCommentColor": "#FFFFFFF2"
+  "preferredIndexColor": "#FFFFFFF2"
+  "preferredTextColor": "#FFFFFFF2"
+  "textColor": "#FFFFFFF2"
+  "textFontSize": 17
+  "textFontWeight": "semibold"
+"verticalCandidates":
+  "candidateStyle": "verticalCandidateStyle"
+  "insets":
+    "bottom": 8
+    "left": 8
+    "right": 8
+    "top": 8
+  "maxColumns": 6
+  "maxRows": 5
+  "separatorColor": "#00000000"
+  "type": "verticalCandidates"
+"verticalCandidatesLayout":
+- "HStack":
+    "subviews":
+    - "Cell": "verticalCandidates"
+- "HStack":
+    "style": "verticalLastRowStyle"
+    "subviews":
+    - "Cell": "verticalPageUpButtonStyle"
+    - "Cell": "verticalPageDownButtonStyle"
+    - "Cell": "verticalReturnButtonStyle"
+    - "Cell": "verticalBackspaceButtonStyle"
+"verticalCandidatesStyle":
+  "backgroundStyle": "keyboardBackgroundStyle"
+"verticalLastRowStyle":
+  "size":
+    "height": 45
+"verticalPageDownButtonStyle":
+  "action":
+    "shortcut": "#verticalCandidatesPageDown"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "verticalPageDownButtonStyleForegroundStyle"
+"verticalPageDownButtonStyleForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "chevron.down"
+"verticalPageUpButtonStyle":
+  "action":
+    "shortcut": "#verticalCandidatesPageUp"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "verticalPageUpButtonStyleForegroundStyle"
+"verticalPageUpButtonStyleForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "chevron.up"
+"verticalReturnButtonStyle":
+  "action":
+    "shortcut": "#candidatesBarStateToggle"
+  "backgroundStyle": "systemButtonBackgroundStyle"
+  "foregroundStyle": "verticalReturnButtonStyleForegroundStyle"
+"verticalReturnButtonStyleForegroundStyle":
+  "buttonStyleType": "systemImage"
+  "fontSize": 18
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "systemImageName": "return"
+"wideVStackStyle":
+  "size":
+    "width":
+      "percentage": 0.22
+"zeroButton":
+  "action":
+    "character": "0"
+  "backgroundStyle": "alphabeticButtonBackgroundStyle"
+  "foregroundStyle":
+  - "zeroButtonForegroundStyle"
+  - "zeroButtonUpBadgeBadgeForegroundStyle"
+  - "zeroButtonDownBadgeBadgeForegroundStyle"
+  "hintSymbolsGridStyle": "zeroButtonHoldGrid"
+  "size":
+    "height": "1/4"
+  "swipeDownAction":
+    "character": "０"
+  "swipeUpAction":
+    "character": "零"
+"zeroButtonDownBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.80000000000000004
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "０"
+"zeroButtonDownBadgeSwipeDownHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "０"
+"zeroButtonForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "0"
+"zeroButtonHoldGrid":
+  "backgroundStyle": "holdGridBackgroundStyle"
+  "moveStep":
+    "horizontal": 8
+    "vertical": 12
+  "selected":
+    "col": 0
+    "row": 0
+  "selectedBackgroundStyle": "holdGridSelectedStyle"
+  "size":
+    "height": 42
+    "width": 38
+  "symbolRows":
+  - - "zeroButtonHoldSym0"
+    - "zeroButtonHoldSym1"
+    - "zeroButtonHoldSym2"
+    - "zeroButtonHoldSym3"
+    - "zeroButtonHoldSym4"
+    - "zeroButtonHoldSym5"
+"zeroButtonHoldSym0":
+  "action":
+    "symbol": "零"
+  "foregroundStyle": "zeroButtonHoldSym0FG"
+"zeroButtonHoldSym0FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "零"
+"zeroButtonHoldSym1":
+  "action":
+    "symbol": "０"
+  "foregroundStyle": "zeroButtonHoldSym1FG"
+"zeroButtonHoldSym1FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "０"
+"zeroButtonHoldSym2":
+  "action":
+    "symbol": "⁰"
+  "foregroundStyle": "zeroButtonHoldSym2FG"
+"zeroButtonHoldSym2FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⁰"
+"zeroButtonHoldSym3":
+  "action":
+    "symbol": "₀"
+  "foregroundStyle": "zeroButtonHoldSym3FG"
+"zeroButtonHoldSym3FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "₀"
+"zeroButtonHoldSym4":
+  "action":
+    "symbol": "⓪"
+  "foregroundStyle": "zeroButtonHoldSym4FG"
+"zeroButtonHoldSym4FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "⓪"
+"zeroButtonHoldSym5":
+  "action":
+    "symbol": "°"
+  "foregroundStyle": "zeroButtonHoldSym5FG"
+"zeroButtonHoldSym5FG":
+  "buttonStyleType": "text"
+  "fontSize": 20
+  "fontWeight": "semibold"
+  "highlightColor": "#FFFFFFFA"
+  "normalColor": "#FFFFFFFA"
+  "text": "°"
+"zeroButtonUpBadgeBadgeForegroundStyle":
+  "buttonStyleType": "text"
+  "center":
+    "y": 0.20000000000000001
+  "fontSize": 8
+  "fontWeight": "semibold"
+  "highlightColor": "#ebebf599"
+  "normalColor": "#ebebf599"
+  "text": "零"
+"zeroButtonUpBadgeSwipeUpHintForegroundStyle":
+  "buttonStyleType": "text"
+  "fontSize": 26
+  "fontWeight": "semibold"
+  "normalColor": "#FFFFFFFA"
+  "text": "零"

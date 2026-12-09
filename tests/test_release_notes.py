@@ -57,6 +57,8 @@ class ReleaseNotesTests(unittest.TestCase):
             notes = NOTES.render(output, '20261010-v2', summary, '全拼增加拆字候选和带调注音。')
             self.assertIn('新增 1 个、修改 1 个、删除 2 个', notes)
             self.assertIn('fuyaorime-20261010-v2-diff-from-20261010.zip', notes)
+            for edition in ('v1', 'v2'):
+                self.assertIn(f'/releases/download/v20261010-v2/fuyaokey-{edition}.cskin', notes)
             self.assertIn('迁入 Fuyao Rime', notes)
             self.assertNotIn('rime_ice', notes)
             for name in ('added.lua', 'changed.yaml', 'deleted.yaml'):

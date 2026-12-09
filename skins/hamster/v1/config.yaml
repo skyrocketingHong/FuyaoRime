@@ -1,0 +1,26 @@
+author: "扶摇skyrocketing (https://github.com/skyrocketingHong)"
+name: "FuyaoKey (v1)"
+numeric:
+  iPad:
+    floating: "numericPortrait"
+    landscape: "iPadNumericLandscape"
+    portrait: "iPadNumericPortrait"
+  iPhone:
+    landscape: "numericLandscape"
+    portrait: "numericPortrait"
+pinyin:
+  iPad:
+    floating: "pinyinPortrait"
+    landscape: "iPadPinyinLandscape"
+    portrait: "iPadPinyinPortrait"
+  iPhone:
+    landscape: "pinyinLandscape"
+    portrait: "pinyinPortrait"
+symbolic:
+  iPad:
+    floating: "symbolicPortrait"
+    landscape: "iPadSymbolicLandscape"
+    portrait: "iPadSymbolicPortrait"
+  iPhone:
+    landscape: "symbolicLandscape"
+    portrait: "symbolicPortrait"

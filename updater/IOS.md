@@ -2,6 +2,8 @@
 
 `FuyaoRimeYuanshu.shortcut` 每次下载最新全量包，覆盖所选方案目录并请求元书重新部署。
 
+FuyaoKey 皮肤使用单独的 `.cskin` 文件，在元书内导入。[皮肤导入步骤](../DEPLOYMENT.md#元书键盘皮肤)
+
 ## 首次设置
 
 1. 将 `.shortcut` 文件通过 AirDrop 或“文件”App 传到 iPhone，打开并添加到“快捷指令”。更新旧版时选择替换。

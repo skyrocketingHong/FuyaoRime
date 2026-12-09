@@ -70,6 +70,9 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Build Hamster skins
+        run: python3 scripts/build_hamster_skins.py
+
       - name: Fetch base configuration
         run: |
           git clone --depth 1 https://github.com/iDvel/rime-ice.git upstream/base
@@ -168,7 +171,11 @@ jobs:
           target_commitish: ${{ github.sha }}
           make_latest: 'true'
           body_path: release_notes.md
-          files: fuyaorime-*.zip
+          files: |
+            fuyaorime-*.zip
+            dist/hamster/fuyaokey-v1.cskin
+            dist/hamster/fuyaokey-v2.cskin
+          fail_on_unmatched_files: true
           draft: false
           prerelease: false
         env:

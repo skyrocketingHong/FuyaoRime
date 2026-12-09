@@ -119,11 +119,14 @@ def render(output, version, summary=None, highlight=''):
         previous = summary['from']
         lines.append(f'- [增量包]({base}fuyaorime-{version}-diff-from-{previous}.zip)：仅用于 `{previous}`，其他版本使用全量包。')
     lines += ['', '解压覆盖到当前 Rime 配置目录后重新部署。']
+    deployment = f'{REPOSITORY}/blob/main/DEPLOYMENT.md'
+    lines += ['', f'- [FuyaoKey v1]({base}fuyaokey-v1.cskin) · [FuyaoKey v2]({base}fuyaokey-v2.cskin)。将皮肤文件直接导入元书。'
+              f'[导入步骤]({deployment}#元书键盘皮肤)']
     legacy_paths = {path for path in summary['deleted'] if path.startswith('rime_ice.')} if summary else set()
     if legacy_paths:
         lines += ['', f'旧版词条和词频可通过快照迁入 Fuyao Rime。[迁移说明]({REPOSITORY}#升级与个人词库迁移)']
     if '-v' in version:
-        lines += ['', f'使用自动更新时，请先更新[桌面脚本]({REPOSITORY}#自动更新)或 [iOS 快捷指令]({REPOSITORY}/blob/main/updater/IOS.md)，旧版不识别修订号。']
+        lines += ['', f'使用自动更新时，请先更新[桌面脚本]({deployment}#自动更新)或 [iOS 快捷指令]({REPOSITORY}/blob/main/updater/IOS.md)，旧版不识别修订号。']
     rows = source_rows(output)
     lines += ['', '<details>', '<summary>词库、模型与来源</summary>', '',
               '| 词库或模型 | 包内版本 |', '| :--- | :--- |']
