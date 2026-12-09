@@ -124,6 +124,7 @@ local newToolbar(isDark=false, params={}) =
     toolbarHeight: keyboardParams.toolbar.height,
     toolbarStyle: utils.newBackgroundStyle(style=toolbarBackgroundStyleName),
     toolbarLayout: toolbarLayout,
+    spacer: {},
     horizontalCandidatesStyle:
       utils.extractProperties(keyboardParams.horizontalCandidateStyle + params, ['insets'])
       {

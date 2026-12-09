@@ -12,6 +12,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 SKINS = ROOT / "skins/hamster"
+SYMBOL_FONT = "fonts/PrivateSymbols-Regular.otf"
 SPEC = importlib.util.spec_from_file_location("build_hamster_skins", ROOT / "scripts/build_hamster_skins.py")
 PACKAGER = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(PACKAGER)
@@ -26,6 +27,12 @@ RETURN_ICONS = {
     6: "magnifyingglass", 7: "arrow.up", 8: "magnifyingglass", 9: "checkmark",
     10: "arrow.up", 11: "arrow.up",
 }
+LANGUAGE_SYMBOLS = {
+    "asciiModeButtonForegroundStyle": "\uE001",
+    "asciiModeIsFalseForegroundStyle": "\uE001",
+    "asciiModeIsTrueForegroundStyle": "\uE002",
+}
+PRIVATE_USE = re.compile(r"[\uE000-\uF8FF\U000F0000-\U000FFFFD\U00100000-\U0010FFFD]")
 
 
 def mapping_nodes(value):
@@ -80,29 +87,38 @@ class HamsterSkinTests(unittest.TestCase):
         expected_members = ["config.yaml", "demo.png", *layouts]
         preview = (SKINS / "demo.png").read_bytes()
         with ZipFile(self.v1) as v1, ZipFile(self.v2) as v2:
-            for archive in (v1, v2):
-                self.assertCountEqual(archive.namelist(), expected_members)
-                self.assertEqual(archive.read("demo.png"), preview)
+            v1_prefix = self.v1.stem + "/"
+            v2_prefix = self.v2.stem + "/"
+            self.assertCountEqual(v1.namelist(), [v1_prefix + name for name in expected_members])
+            self.assertCountEqual(v2.namelist(), [v2_prefix + name for name in [*expected_members, SYMBOL_FONT]])
+            self.assertEqual(v1.read(v1_prefix + "demo.png"), preview)
+            self.assertEqual(v2.read(v2_prefix + "demo.png"), preview)
             for name in ("config.yaml", *layouts):
                 with self.subTest(name=name):
-                    self.assertEqual(v1.read(name), (v1_root / name).read_bytes())
+                    self.assertEqual(v1.read(v1_prefix + name), (v1_root / name).read_bytes())
 
-            config = v2.read("config.yaml").decode("utf-8")
+            self.assertEqual(v2.read(v2_prefix + SYMBOL_FONT), (SKINS / "v2" / SYMBOL_FONT).read_bytes())
+            config = v2.read(v2_prefix + "config.yaml").decode("utf-8")
             self.assertRegex(config, r'(?m)^"?schemaVersion"?: 2$')
+            self.assertRegex(config, r'(?m)^"?fontFace"?:$')
+            self.assertRegex(config, rf'(?m)^ +"?url"?: "?{re.escape(Path(SYMBOL_FONT).name)}"?$')
+            self.assertRegex(config, r'(?m)^ +"?location"?: 57345$')
+            self.assertRegex(config, r'(?m)^ +(?:- )?"?length"?: 3$')
             references = re.findall(r'(?m)^ +"?(?:portrait|landscape|floating)"?: "?(\w+)"?$', config)
             self.assertEqual(len(references), 15)
             self.assertEqual({f"light/{name}.yaml" for name in references},
                              {name for name in layouts if name.startswith("light/")})
 
-    def test_native_panel_and_return_states_in_every_layout(self):
+    def test_native_panel_and_key_states_in_every_layout(self):
         with ZipFile(self.v2) as archive:
             for path in archive.namelist():
-                if path == "config.yaml" or not path.endswith(".yaml"):
+                if not path.endswith(".yaml") or Path(path).name == "config.yaml":
                     continue
                 with self.subTest(path=path):
                     layout = json.loads(archive.read(path))
                     self.assert_panel_and_references(layout)
                     self.assert_return_states(layout)
+                    self.assert_key_symbols(layout, Path(path).stem.lower())
 
     def assert_panel_and_references(self, layout):
         panel = layout["candidateFilterPanelStyle"]
@@ -111,14 +127,35 @@ class HamsterSkinTests(unittest.TestCase):
         self.assertTrue(panel["pressed"]["backgroundColor"])
         self.assertNotIn("backgroundColor", panel)
         self.assertEqual(layout["expandButton"]["action"], {"shortcut": "#candidateFilterPanelToggle"})
+        self.assertEqual(layout["spacer"], {})
         for node in mapping_nodes(layout):
             self.assertFalse(LEGACY_KEYS.intersection(node))
             for key, value in node.items():
                 if key.endswith("Style") or key in ("Cell", "symbolRows"):
                     for name in reference_names(value):
-                        if key == "Cell" and name == "spacer":
-                            continue
                         self.assertIn(name, layout)
+
+    def assert_key_symbols(self, layout, name):
+        expected = {}
+        if "pinyin" in name:
+            expected.update(LANGUAGE_SYMBOLS)
+            language_key = layout["asciiModeButton"]
+            self.assertEqual(language_key["foregroundStyle"], "asciiModeButtonForegroundStyle")
+            language_styles = {state["when"]["value"]: state["foregroundStyle"] for state in language_key["states"]
+                               if state["when"].get("rimeOption") == "ascii_mode"}
+            self.assertEqual(language_styles, {False: "asciiModeIsFalseForegroundStyle",
+                                               True: "asciiModeIsTrueForegroundStyle"})
+        if name.startswith("pinyin"):
+            expected["emojiButtonForegroundStyle"] = "\uE003"
+            self.assertEqual(layout["emojiButton"]["foregroundStyle"], "emojiButtonForegroundStyle")
+
+        for style_name, symbol in expected.items():
+            style = layout[style_name]
+            self.assertEqual(style["buttonStyleType"], "text")
+            self.assertEqual(style["text"], symbol)
+            self.assertNotIn("systemImageName", style)
+            self.assertNotIn("highlightSystemImageName", style)
+        self.assertCountEqual(PRIVATE_USE.findall(json.dumps(layout, ensure_ascii=False)), expected.values())
 
     def assert_return_states(self, layout):
         button = layout["enterButton"]

@@ -18,6 +18,7 @@
 local colors = import '../Constants/Colors.libsonnet';
 local fonts = import '../Constants/Fonts.libsonnet';
 local holdSymbols = import '../Constants/HoldSymbols.libsonnet';
+local symbols = import 'Symbols.libsonnet';
 local utils = import 'Utils.libsonnet';
 
 // ── 下滑功能的虚拟按键定义 ───────────────────────────────────
@@ -54,8 +55,8 @@ local asciiModeForegroundStyles(isDark) =
     text: text,
   }, isDark);
   {
-    asciiModeIsTrueForegroundStyle: style('英'),
-    asciiModeIsFalseForegroundStyle: style('中'),
+    asciiModeIsTrueForegroundStyle: style(symbols.latin),
+    asciiModeIsFalseForegroundStyle: style(symbols.chinese),
   };
 
 {

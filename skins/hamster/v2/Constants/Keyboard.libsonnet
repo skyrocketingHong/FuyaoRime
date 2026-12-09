@@ -13,6 +13,7 @@
  */
 local colors = import 'Colors.libsonnet';
 local fonts = import 'Fonts.libsonnet';
+local symbols = import '../Components/Symbols.libsonnet';
 
 {
   local root = self,
@@ -444,12 +445,12 @@ local fonts = import 'Fonts.libsonnet';
       },
     },
 
-    // 表情键使用系统笑脸图标，不设圆形底色
+    // 表情键使用符号字体中的笑脸图标，不设圆形底色
     emojiButton: {
       name: 'emojiButton',
       params: {
         action: { keyboardType: 'emojis' },
-        systemImageName: 'face.smiling',
+        text: symbols.emoji,
         fontSize: 20,
         fontWeight: 'regular',
       },
@@ -501,8 +502,7 @@ local fonts = import 'Fonts.libsonnet';
       name: 'asciiModeButton',
       params: {
         action: { shortcut: '#中英切换' },
-        // 中文和英文模式使用易辨识的文字标签。
-        text: '中',
+        text: symbols.chinese,
         fontSize: 24,
         fontWeight: 'regular',
         // 显式禁用短按气泡；App 的“显示按键气泡”全局设置若开启仍会优先显示。

@@ -25,6 +25,7 @@ LAYOUTS = (
     "symbolicPortrait",
 )
 CONFIG_FILES = ("config.yaml", *(f"{theme}/{layout}.yaml" for theme in THEMES for layout in LAYOUTS))
+SYMBOL_FONT = "fonts/PrivateSymbols-Regular.otf"
 
 
 def read_asset(path):
@@ -51,9 +52,10 @@ def compile_v2(entry):
 
 def build(source_dir, output_dir):
     preview = read_asset(source_dir / "demo.png")
+    v2 = source_dir / "v2"
     archives = {
-        "fuyaokey-v1.cskin": {name: read_asset(source_dir / "v1" / name) for name in CONFIG_FILES},
-        "fuyaokey-v2.cskin": compile_v2(source_dir / "v2" / "main.jsonnet"),
+        "fuyaokey-v1": {name: read_asset(source_dir / "v1" / name) for name in CONFIG_FILES},
+        "fuyaokey-v2": compile_v2(v2 / "main.jsonnet") | {SYMBOL_FONT: read_asset(v2 / SYMBOL_FONT)},
     }
 
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -61,15 +63,16 @@ def build(source_dir, output_dir):
         staging_dir = Path(temporary)
         for name, members in archives.items():
             members = {"config.yaml": members["config.yaml"], "demo.png": preview} | members
-            with ZipFile(staging_dir / name, "w") as archive:
+            with ZipFile(staging_dir / f"{name}.cskin", "w") as archive:
                 for member, contents in members.items():
-                    info = ZipInfo(member)
+                    # Hamster expects a single skin directory named after the archive.
+                    info = ZipInfo(f"{name}/{member}")
                     info.create_system = 3  # Store Unix permissions on every host.
                     info.external_attr = 0o100644 << 16
                     archive.writestr(info, contents, compress_type=ZIP_DEFLATED)
         for name in archives:
-            destination = output_dir / name
-            (staging_dir / name).replace(destination)
+            destination = output_dir / f"{name}.cskin"
+            (staging_dir / destination.name).replace(destination)
             print(f"元书皮肤已生成：{destination}")
 
 

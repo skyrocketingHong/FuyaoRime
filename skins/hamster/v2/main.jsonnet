@@ -4,6 +4,7 @@ local portraitNumeric = import 'Components/PortraitNumeric.libsonnet';
 local landscapeNumeric = import 'Components/LandscapeNumeric.libsonnet';
 local symbolic = import 'Components/Symbolic.libsonnet';
 local returnKey = import 'Components/ReturnKey.libsonnet';
+local symbols = import 'Components/Symbols.libsonnet';
 
 local keyboards = {
   pinyin(isDark, isPortrait, isPad):
@@ -27,6 +28,7 @@ local config = {
   schemaVersion: 2,
   name: 'FuyaoKey (v2)',
   author: '扶摇skyrocketing (https://github.com/skyrocketingHong)',
+  fontFace: symbols.fontFace,
 } + {
   [kind]: {
     [device]: {

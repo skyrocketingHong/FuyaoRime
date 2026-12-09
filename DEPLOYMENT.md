@@ -214,6 +214,8 @@ python3 -m unittest discover -s tests -p 'test_radical_readings.py' -v
 python3 scripts/build_hamster_skins.py
 ```
 
-两个 `.cskin` 文件位于 `dist/hamster/`，可直接分享给元书。
+两个 `.cskin` 文件位于 `dist/hamster/`，可直接分享给元书。包内只有一层与文件同名的目录，内含 `config.yaml`、`demo.png`、`light/` 和 `dark/`。[元书打包脚本](https://github.com/imfuxiao/hamster-skin-skill/blob/main/scripts/package_skin.sh)
 
 v2 的配置和布局由 [Jsonnet 源码](skins/hamster/v2/main.jsonnet) 生成，编辑按键与样式时从该入口及其引用的组件着手。
+
+v2 的 `fonts/PrivateSymbols-Regular.otf` 沿用原版 v1 皮肤的 Apple CoreGlyphsPrivate 字形，仅映射中英切换键和表情键的三个码位。字体文件 SHA-256 为 `cb3c2e9363bb4f9df0cb24d448b9843859e54f2e56b9605c31297ec3d78db11d`。
