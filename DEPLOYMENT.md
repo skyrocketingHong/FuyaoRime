@@ -208,10 +208,12 @@ python3 -m unittest discover -s tests -p 'test_radical_readings.py' -v
 
 ### 元书皮肤包
 
-在仓库根目录运行下列命令。
+需要 Python 3 和 Jsonnet 命令行工具。macOS 可用 `brew install jsonnet`，Ubuntu 可用 `sudo apt install jsonnet`。在仓库根目录运行：
 
 ```bash
 python3 scripts/build_hamster_skins.py
 ```
 
 两个 `.cskin` 文件位于 `dist/hamster/`，可直接分享给元书。
+
+v2 的配置和布局由 [Jsonnet 源码](skins/hamster/v2/main.jsonnet) 生成，编辑按键与样式时从该入口及其引用的组件着手。

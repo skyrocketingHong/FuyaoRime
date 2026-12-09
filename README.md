@@ -30,6 +30,8 @@ Fuyao Rime 基于 [雾凇拼音](https://github.com/iDvel/rime-ice)，适用于 
 
 **FuyaoKey（扶摇键盘）**由扶摇skyrocketing制作。两版使用同一张浅色键盘预览。下载 `fuyaokey-v1.cskin` 或 `fuyaokey-v2.cskin`，在元书内导入。[GitHub Releases](https://github.com/skyrocketingHong/FuyaoRime/releases/latest) · [皮肤导入步骤](DEPLOYMENT.md#元书键盘皮肤)
 
+v2 支持展开候选后按单字、表情和首笔筛选，并根据输入框状态禁用回车键。
+
 <img src="skins/hamster/demo.png" alt="FuyaoKey 元书键盘皮肤预览" width="440">
 
 ## 输入方案与自定义
