@@ -1,7 +1,9 @@
+<p align="center">English · <a href="README_ZH.md">简体中文</a></p>
+
 <h1 align="center">FuyaoRime</h1>
 
 <p align="center">
-  每日自动同步发布的 Rime 配置，整合万象语言模型与扩展词库
+  Daily-synced Rime input configuration combining rime-ice, the Wanxiang language model, and extended dictionaries.
 </p>
 
 <p align="center">
@@ -10,57 +12,64 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-blue" alt="GPL-3.0"></a>
 </p>
 
-Fuyao Rime 基于 [雾凇拼音](https://github.com/iDvel/rime-ice)，适用于 macOS 鼠须管、Windows 小狼毫、Linux Rime、Android 小企鹅输入法和 iOS 元书。
+FuyaoRime is a ready-to-use Rime configuration built on [rime-ice](https://github.com/iDvel/rime-ice). GitHub Actions pulls upstream dictionaries and the language model every day and publishes installable archives to Releases. It works across macOS (Squirrel), Windows (Weasel), Linux (fcitx5-rime and ibus-rime), Android (fcitx5-android), and iOS (Hamster).
 
-- 保留全拼、七种双拼、九键、部件拆字和英文方案。全拼整合万象语言模型、扩展词库及带调注音的拆字混输。
-- macOS、Windows 和 Linux fcitx5 提供薄荷绿、柑橘黄皮肤，支持浅色和深色。元书提供 FuyaoKey v1 和 v2 键盘皮肤。
-- 提供四平台更新脚本及元书更新快捷指令。
+## Features
 
-## 安装与更新
+- **Full schema set and extended dictionaries**: Keeps full Pinyin (Fuyao Rime), seven Shuangpin layouts, T9 (disabled by default), and English input. Full Pinyin pairs the Wanxiang language model with extra dictionaries covering Wikipedia, Wikisource, Wiktionary, Moegirlpedia, Chinese place names, personal names, idioms, classical poetry, trending terms, and web slang.
+- **Prefix-free radical lookup and typing tweaks**: Type component Pinyin directly in full Pinyin to find rare characters with tone-marked readings (for example, `mamama` or `ma'ma'ma` for "骉" and "驫") without pushing regular top candidates out of the way, while keeping the `uU` reverse lookup prefix. The English schema also supports lowercase three-letter matching (such as `ios` for `iOS`), and punctuation follows full-width rules consistently.
+- **Cross-platform themes and skins**: Includes Mint Green (薄荷绿) and Citrus Yellow (柑橘黄) themes in light and dark modes for macOS, Windows, and Linux fcitx5, plus standalone FuyaoKey keyboard skins for iOS Hamster.
+- **Daily sync and update tools**: The sync workflow is scheduled daily at 05:00 CST (UTC+8), with actual release times depending on GitHub Actions scheduling. Update scripts for macOS, Windows, Linux, and Android, along with an iOS Hamster Shortcut, are provided for routine updates.
 
-安装对应的 Rime 客户端，在 [GitHub Releases](https://github.com/skyrocketingHong/FuyaoRime/releases/latest) 下载配置包。首次安装或跨版本更新使用 `fuyaorime-YYYYMMDD.zip`。增量包只适用于文件名中 `from` 之后指定的版本。
+## Quick Start
 
-配置目录、手动部署、自动更新与定时任务见[部署指南](DEPLOYMENT.md)。元书快捷指令的生成和导入见 [iOS 使用说明](updater/IOS.md)。
+1. Install a Rime client for your platform.
+2. Download the latest archive from [GitHub Releases](https://github.com/skyrocketingHong/FuyaoRime/releases/latest):
+   - Use the full package (`fuyaorime-YYYYMMDD.zip`) for first-time setup, multi-version jumps, or when your local version is unknown.
+   - Use an incremental diff package only when upgrading from the exact base version listed after `from` in the filename.
+3. Copy the files into your Rime user directory and redeploy.
 
-### 升级与个人词库迁移
+See the companion guides (in Chinese) for step-by-step instructions:
 
-全拼、九键和七种双拼共用 `fuyao_rime.userdb`。从旧版恢复词条与词频时，按[迁移步骤](DEPLOYMENT.md#升级与个人词库迁移)转换个人快照。
+- Platform paths, manual setup, user dictionary migration, updater scripts, scheduled updates, and local builds: [Deployment Guide](DEPLOYMENT.md)
+- Importing and running the iOS Hamster update Shortcut: [iOS Guide](updater/IOS.md)
+- Desktop and Hamster font fallback order and download sources: [Font List](FONTS.md)
 
-## 元书键盘皮肤
+## Hamster Keyboard Skin
 
-**FuyaoKey（扶摇键盘）**由扶摇skyrocketing制作。两版使用同一张浅色键盘预览。下载 `fuyaokey-v1.cskin` 或 `fuyaokey-v2.cskin`，在元书内导入。[GitHub Releases](https://github.com/skyrocketingHong/FuyaoRime/releases/latest) · [皮肤导入步骤](DEPLOYMENT.md#元书键盘皮肤)
+**FuyaoKey** is a standalone keyboard skin for iOS Hamster created by 扶摇skyrocketing. It is distributed separately from the Rime configuration archives: download `fuyaokey-v2.cskin` or `fuyaokey-v1.cskin` from [GitHub Releases](https://github.com/skyrocketingHong/FuyaoRime/releases/latest) and import it in Hamster. Compared with v1, v2 adds expanded-candidate filtering by single character, emoji, or first stroke, and adapts the return key to the current input field state. For import steps, see the [Deployment Guide](DEPLOYMENT.md#元书键盘皮肤).
 
-v2 支持展开候选后按单字、表情和首笔筛选，并根据输入框状态禁用回车键。
+<p align="center">
+  <img src="skins/hamster/demo.png" alt="FuyaoKey Hamster keyboard skin preview" width="440">
+</p>
 
-<img src="skins/hamster/demo.png" alt="FuyaoKey 元书键盘皮肤预览" width="440">
+## Project Structure
 
-## 输入方案与自定义
+| Path | Description |
+| --- | --- |
+| `overlay/` | Custom patches for schema list, punctuation, full Pinyin model and radical Lua filter, English schema, and desktop themes |
+| `skins/hamster/` | FuyaoKey Hamster skin sources (v1 YAML, v2 Jsonnet) and preview image |
+| `updater/` | Update scripts for macOS, Windows, Linux, and Android, plus the iOS Shortcut builder and user-dictionary migration script |
+| `scripts/` | Dictionary sync and build scripts, package assembly, diff packaging, and release-note generation |
+| `.github/workflows/` | Daily sync and release workflow |
 
-全拼方案 ID 为 `fuyao_rime`。输入 `mamama` 或 `ma'ma'ma` 可用部件拼音找出骉、驫等字，原有 `uUmamama` 反查也可使用。普通候选前三项优先，其后最多插入两个完整拆字候选。双拼沿用各自的拼写规则，英文方案支持输入 `ios` 匹配 `iOS`。
+## Sources and License
 
-- 九键默认关闭。方案清单与标点设置见 [default.custom.yaml](overlay/default.custom.yaml)。
-- 全拼模型、模糊音和拆字设置见 [fuyao_rime.custom.yaml](overlay/fuyao_rime.custom.yaml)。添加额外词库时，将 `.dict.yaml` 放入 `custom_dicts/` 并在 [fuyao_rime.custom.dict.yaml](overlay/fuyao_rime.custom.dict.yaml) 的 `import_tables` 引用。
-- 桌面皮肤设置见[鼠须管](overlay/squirrel.custom.yaml)、[小狼毫](overlay/weasel.custom.yaml)和 [fcitx5](overlay/fcitx5-themes)。各客户端的字体顺序和元书设置见[字体清单](FONTS.md)。
+This configuration is assembled from the following upstream projects and public corpora:
 
-## 同步与构建
+- [rime-ice](https://github.com/iDvel/rime-ice) (maintained by Dvel and contributors): base input schemas and core dictionaries
+- [rime-radical-pinyin](https://github.com/mirtlecn/rime-radical-pinyin): radical lookup dictionary and tone-marked readings
+- [rime_wanxiang](https://github.com/amzxyz/rime_wanxiang) · [rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data): Chinese grammar and language model
+- [fcitx5-pinyin-zhwiki](https://github.com/felixonmars/fcitx5-pinyin-zhwiki) · [Wikimedia Dumps](https://dumps.wikimedia.org/): Wikipedia, Wikisource, Wiktionary, and web-slang dictionaries
+- [mw2fcitx](https://github.com/outloudvi/mw2fcitx): Moegirlpedia dictionary
+- [Sogou Dictionaries](https://pinyin.sogou.com) · [imewlconverter](https://github.com/studyzy/imewlconverter): place names, trending terms, idioms, classical poetry, and dictionary conversion
+- [Chinese-Names-Corpus](https://github.com/wainshine/Chinese-Names-Corpus) · [pypinyin](https://github.com/mozillazg/pypinyin): Chinese name corpus and Pinyin annotation
+- [Hamster v1 Docs](https://ihsiao.com/apps/hamster/v3/docs/guides/skins/v1/structure/) · [Hamster v2 Docs](https://ihsiao.com/apps/hamster/v3/docs/guides/skins/v2/overview/): FuyaoKey skin format specifications
 
-[同步工作流](.github/workflows/sync.yml)每日计划在北京时间 05:00 运行，实际时间取决于 GitHub Actions 调度。手动触发时可通过 `revision` 发布同日修订版，并通过 `release_note` 填写主要变化。[本地构建配置与皮肤](DEPLOYMENT.md#本地构建)
+Licensed under [GPL-3.0](LICENSE). This repository is maintained primarily for personal use and does not accept feature or customization requests; reproducible sync failures and configuration bug reports are welcome.
 
-## 来源与许可
+## AI-Assisted Development
 
-配置包遵循 [GPL-3.0](LICENSE)。项目以个人使用为主，仅接受可复现的同步失败或配置错误报告。
-
-- 基础配置和词库由 Dvel 及其贡献者维护。[雾凇拼音](https://github.com/iDvel/rime-ice)
-- 拆字词库与带调注音。[部件拆字](https://github.com/mirtlecn/rime-radical-pinyin)
-- [万象拼音](https://github.com/amzxyz/rime_wanxiang)、[万象语言模型](https://github.com/amzxyz/rime-wanxiang-data)。
-- 维基系词库。[fcitx5-pinyin-zhwiki](https://github.com/felixonmars/fcitx5-pinyin-zhwiki) · [Wikimedia Dumps](https://dumps.wikimedia.org/)
-- [萌娘百科词库](https://github.com/outloudvi/mw2fcitx)。
-- [搜狗词库](https://pinyin.sogou.com)、[深蓝词库转换](https://github.com/studyzy/imewlconverter)。
-- [中文姓名语料](https://github.com/wainshine/Chinese-Names-Corpus)、[pypinyin](https://github.com/mozillazg/pypinyin)。
-- FuyaoKey 的皮肤格式。[元书 v1 文档](https://ihsiao.com/apps/hamster/v3/docs/guides/skins/v1/structure/) · [元书 v2 文档](https://ihsiao.com/apps/hamster/v3/docs/guides/skins/v2/overview/)
-
-## AI 辅助开发
-
-本项目在开发过程中使用生成式 AI 协助编码。
+This project was developed with assistance from generative AI.
 
 [![Vibe PR](https://raw.githubusercontent.com/fenxer/llm-things/main/stickers/vibe-pr.svg)](https://github.com/fenxer/llm-things/blob/main/stickers/vibe-pr.svg)

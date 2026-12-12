@@ -18,7 +18,7 @@ FuyaoKey 皮肤使用单独的 `.cskin` 文件，在元书内导入。[皮肤导
 
 完成后会打开元书并请求部署。若未自动执行，在元书中手动选择“RIME → 重新部署”。
 
-升级后在元书输入方案中选择“Fuyao Rime”。恢复旧词频和个人补丁时，见[升级与个人词库迁移](../README.md#升级与个人词库迁移)。
+升级后在元书输入方案中选择“Fuyao Rime”。恢复旧词频和个人补丁时，见[升级与个人词库迁移](../DEPLOYMENT.md#升级与个人词库迁移)。
 
 更新保留原有目录及根目录的 `installation.yaml`、`userdb` 和所有 `*.userdb`；其他同名配置会被覆盖，请先备份自定义内容。启用 iCloud 自动复制时，云端旧配置可能覆盖本地更新，见[文件管理说明](https://ihsiao.com/apps/hamster/v3/docs/guides/file-manager/)。
 
