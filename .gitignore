@@ -49,7 +49,6 @@ build/
 *.tmp
 *.bak
 *.log
-AGENTS.md
 
 # 虚拟环境
 .venv/
